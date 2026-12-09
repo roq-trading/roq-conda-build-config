@@ -36,12 +36,6 @@ python:
   - 3.14
   # - 3.15
 
-python:
-  - '<3.14.11'  # conda-forge download issue on 20261209, must have been a bad build
-
-python-gil:
-  - '<3.14.11'  # conda-forge download issue on 20261209, must have been a bad build
-
 fmt:
   - '>=12.2'
 
